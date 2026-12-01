@@ -44,4 +44,4 @@ Abra no navegador o endereço informado pelo Vite (normalmente `http://localhost
 
 ## Estudante
 
-**SEU NOME COMPLETO**
+Tarsilio Aureliano Soares Silva.
